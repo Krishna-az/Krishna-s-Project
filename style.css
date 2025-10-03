@@ -1,0 +1,404 @@
+*{
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box; 
+    }
+    .container{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+    }
+    nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    margin: 10px;
+    width: 80vw;
+    height: 80px;
+    }
+    nav .link ul{
+      display: flex;
+      gap: 20px;
+      list-style-type: none;
+    }
+    .btns{
+      padding: 10px;
+    }
+    nav .btns button{
+      background-color: white;
+      cursor: pointer;
+      width: 80px;
+      border: none;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    nav .link ul a{
+      color: white;
+      text-decoration: none ;
+    }
+    nav .link ul a :hover{
+     text-decoration: underline; 
+    }
+    .hero{
+      width: 80vw;
+    }
+    .hero img{
+      width: 100%;
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+    .categories{
+    width: 80vw;
+    height: 350px;
+    background-color: black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   } 
+   .heading h2{
+    color: white;
+    
+    justify-content: center;
+    
+   }
+   .Ccards{
+    width: 100%;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+   }
+   .card img{
+    width: 200px;
+    height: 200px;
+    margin: 15px;
+   }
+   .card{
+    
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    margin: 15px;
+    
+    border-radius: 25px;
+   }
+   .container .categories .card{
+    display: flex;
+    
+   }
+   .product {
+      width: 80vw;
+      height: auto;
+      flex-direction: column;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+      margin-bottom: 30px;
+      gap: 20px;
+    }
+
+    .products {
+      display: flex;
+      width: 100%;
+      height: auto;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      
+    }
+
+    .products .cards {
+      width: 260px;
+      height: 400px;
+      background-color: black;
+      color: white;
+      border-radius: 20px;
+
+
+
+
+    }
+
+    .products .cards img {
+      margin: 15px;
+
+    }
+
+    .products .cards button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 13px;
+    }
+
+    .products .cards .cardinfo {
+      color: rgb(27, 222, 215);
+    }
+
+    .product .heading h2 {
+      text-align: center;
+    }
+    .promotion .hheading h2{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+   } 
+   .contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 60px auto;
+  background: black;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.contact-info {
+  flex: 1;
+  padding: 50px;
+  min-width: 300px;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.contact-info p {
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 16px;
+}
+
+.contact-form .input-group {
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #28a745;
+  outline: none;
+  background-color: #fff;
+}
+
+.contact-form button {
+  padding: 14px 24px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 2s 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #218838;
+}
+
+.contact-map {
+  flex: 1;
+  min-width: 300px;
+  height: auto;
+  min-height: 400px;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {}
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+  .contact-info,
+  .contact-map {
+    padding: 20px;
+  }
+  /* Footer Styling */
+.footer {
+  background-color: #111;
+  color: #ddd;
+  padding: 40px 0 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  
+}
+
+.footer-logo {
+  flex: 1 1 250px;
+}
+
+.footer-logo img {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer-links,
+.footer-contact {
+  flex: 1 1 200px;
+  margin-top: 20px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #bbb;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #fff;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #bbb;
+  margin-right: 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  font-size: 14px;
+  color: #666;
+}
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  width: 80vw;
+  margin: auto;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Logo and Title */
+.footer-brand {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-brand img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.footer-brand h2 {
+  color: white;
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Footer Sections */
+.footer-section {
+  flex: 1 1 200px;
+}
+
+.footer-section h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-section ul li:hover {
+  text-decoration: underline;
+}
+
+.footer-section p {
+  font-size: 14px;
+}
+
+.app-links img {
+  width: 120px;
+  margin: 5px 0;
+  display: block;
+}
